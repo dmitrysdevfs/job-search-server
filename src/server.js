@@ -6,7 +6,7 @@ import pino from 'pino-http';
 
 import { getEnvVar } from './utils/getEnvVar.js';
 
-const PORT = Number(getEnvVar('PORT', '3000'));
+const PORT = Number(getEnvVar('PORT', '3001'));
 
 export function startServer() {
   const app = express();
