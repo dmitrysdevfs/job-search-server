@@ -5,6 +5,11 @@
 !/uploads/.gitkeep
 
 .env
+venv/
+
+# Debug and temporary scripts
+scripts/debug_crimea.py
+scripts/check_crimea.js
 
 .vscode
 .DS_Store
